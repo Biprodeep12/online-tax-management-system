@@ -10,7 +10,6 @@
   },
   "dependencies": {
     "lucide-react": "^0.475.0",
-    "online-tax-management-system": "file:..",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
