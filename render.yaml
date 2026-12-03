@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: oitms-tax-portal
+    runtime: node
+    plan: free
+    buildCommand: npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 22.16.0
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DOC_ENCRYPTION_KEY
+        generateValue: true
+      - key: DB_PATH
+        value: /tmp/oitms-data/oitms.db
+      - key: UPLOAD_DIR
+        value: /tmp/oitms-data/uploads

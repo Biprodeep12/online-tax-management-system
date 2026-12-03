@@ -1,0 +1,17 @@
+{
+  "name": "online-tax-management-system",
+  "version": "1.0.0",
+  "description": "Online Income Tax Management System (OITMS) - Full-stack prototype with Vite+React, Node.js, and SQLite",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "build": "npm --prefix server install && npm --prefix client install && npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "test": "npm --prefix server test"
+  }
+}
